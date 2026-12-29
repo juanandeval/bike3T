@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101713"><title>Operación: Bicicleta nueva</title>
+<style>
+:root{--bg:#101713;--panel:#19231d;--muted:#a9b5ad;--lime:#c8f169;--line:#304036;--white:#f5f7f3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.wrap{width:min(980px,calc(100% - 32px));margin:auto}.top{padding:24px 0 14px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.brand{color:var(--lime);font-weight:800}.hero{display:grid;grid-template-columns:1fr .9fr;gap:32px;align-items:center;padding:35px 0 55px}.eyebrow{color:var(--lime);font-size:.8rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}h1{font-size:clamp(2.7rem,7vw,5.3rem);line-height:.98;letter-spacing:-.06em;margin:15px 0 20px}.intro{font-size:1.08rem;color:#c5cec7;max-width:470px}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#dce5dc;font-size:.85rem;margin:10px 6px 0 0}.bike{width:100%;height:520px;object-fit:cover;object-position:center;border-radius:22px;border:1px solid #34443a;box-shadow:0 24px 70px #0007}.section{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,36px);margin-bottom:22px}.section h2{font-size:1.65rem;letter-spacing:-.035em;margin:0 0 8px}.muted{color:var(--muted)}.progress-head{display:flex;justify-content:space-between;gap:12px;align-items:end;margin:25px 0 12px}.amount{font-size:clamp(2rem,6vw,3.2rem);font-weight:850;letter-spacing:-.06em;color:var(--lime);line-height:1}.small-label{font-size:.8rem;color:var(--muted)}.track{height:15px;background:#344238;border-radius:20px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#9acb42,var(--lime));border-radius:20px;transition:width .5s ease}.progress-foot{display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem;margin-top:10px}.contribute{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.paybox{background:#121b15;border:1px solid var(--line);border-radius:16px;padding:20px}.paybox h3{margin:0 0 5px}.btn{border:0;border-radius:999px;padding:13px 18px;font-weight:800;font-size:.95rem;cursor:pointer;background:var(--lime);color:#152014}.btn.secondary{background:transparent;border:1px solid #627467;color:var(--white)}.btn:focus-visible{outline:3px solid white;outline-offset:3px}.phone{font-size:1.25rem;font-weight:750;letter-spacing:.04em;margin:14px 0;overflow-wrap:anywhere}.hidden{display:none}.note{font-size:.8rem;color:var(--muted);margin:12px 0 0}.thanks{text-align:center}.thanks p{max-width:600px;margin:8px auto 0;color:#c5cec7}.footer{padding:20px 0 40px;text-align:center;color:#839087;font-size:.78rem}.toast{min-height:20px;color:var(--lime);font-size:.85rem;margin-top:8px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:24px;padding-top:22px}.bike{height:auto;max-height:560px;object-fit:contain;background:#e8e9e4}.contribute{grid-template-columns:1fr}.top{padding-top:18px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><span class="brand">Proyecto cumpleaños</span><span>Una bici. Muchos cómplices.</span></header>
+<main class="wrap">
+<section class="hero">
+ <div><div class="eyebrow">Operación · Bicicleta nueva</div><h1>Este año,<br>regálame<br>kilómetros.</h1>
+ <p class="intro">Se acerca mi cumpleaños y tengo una ilusión entre ceja y ceja. Si te apetece hacerme un regalo, puedes participar en esta pequeña operación ciclista con una aportación, por pequeña que sea.</p>
+ <span class="pill">3T Ultra² Italia</span><span class="pill">Talla XS</span><span class="pill">Aportaciones desde 1 €</span>
+ </div>
+ <img class="bike" src="bicicleta.webp" alt="Bicicleta 3T Ultra² Italia elegida para el proyecto">
+</section>
+<section class="section" aria-labelledby="progress-title">
+ <div class="eyebrow">Entre todos, un poquito más cerca</div><h2 id="progress-title">Así va la operación</h2>
+ <p class="muted">Cada aportación suma. ¡Gracias por empujar este proyecto!</p>
+ <div class="progress-head"><div><div class="amount" id="raised">1.350 €</div><div class="small-label">Recaudado, incluida mi aportación</div></div><div class="small-label">Objetivo</div></div>
+ <div class="track" role="progressbar" aria-label="Progreso de la campaña" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar" id="bar"></div></div>
+ <div class="progress-foot"><span id="percent">¡Arrancamos!</span><span>Gracias por estar ahí ❤️</span></div>
+</section>
+<section class="section" id="aportar"><div class="eyebrow">Tu regalo</div><h2>¿Te sumas?</h2><p class="muted">Puedes aportar desde 1 € por Bizum. El número permanece oculto hasta que decidas mostrarlo.</p>
+ <div class="contribute">
+  <div class="paybox"><h3>📱 Bizum</h3><p class="muted">Pulsa para ver el número y copiarlo.</p>
+   <button class="btn" id="showBtn" type="button" aria-expanded="false">Mostrar número Bizum</button>
+   <div id="phoneArea" class="hidden"><div class="phone" id="phone">AÑADE_TU_NUMERO</div><button class="btn secondary" id="copyBtn" type="button">Copiar número</button><div class="note">Concepto: Mi nueva bici</div><div class="toast" id="toast" aria-live="polite"></div></div>
+  </div>
+  <div class="paybox"><h3>🎁 Aportación</h3><p class="muted">Desde 1 €. Toda ayuda cuenta y se agradece igual.</p><p class="note">Cuando me hagas el Bizum, si quieres, avísame para que pueda actualizar el progreso. Esta primera versión no procesa pagos ni actualiza las aportaciones automáticamente.</p></div>
+ </div>
+</section>
+<section class="section thanks"><div class="eyebrow">Patrocinadores oficiales</div><h2>Lo importante es el detalle.</h2><p>Prometo enseñaros la bici cuando llegue y acordarme de quienes habéis formado parte de esta aventura. ¡Gracias por el empujón!</p></section>
+</main><footer class="wrap footer">Hecha con cariño, ilusión y ganas de pedalear.</footer>
+<script>
+// CONFIGURACIÓN: cambia estos valores antes de publicar.
+const CONFIG = { aportacionInicial: 1350, numeroBizum: 'AÑADE_TU_NUMERO', porcentajeVisual: 38.57 };
+// El porcentaje visual es orientativo porque el importe total del objetivo no se publica.
+const euros = new Intl.NumberFormat('es-ES',{maximumFractionDigits:0});
+document.getElementById('raised').textContent = euros.format(CONFIG.aportacionInicial)+' €';
+document.getElementById('bar').style.width = CONFIG.porcentajeVisual+'%';
+document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',CONFIG.porcentajeVisual);
+document.getElementById('percent').textContent = CONFIG.porcentajeVisual.toLocaleString('es-ES',{maximumFractionDigits:1})+' % del camino recorrido';
+document.getElementById('phone').textContent = CONFIG.numeroBizum;
+const showBtn=document.getElementById('showBtn'), phoneArea=document.getElementById('phoneArea');
+showBtn.addEventListener('click',()=>{const open=phoneArea.classList.toggle('hidden')===false;showBtn.textContent=open?'Ocultar número Bizum':'Mostrar número Bizum';showBtn.setAttribute('aria-expanded',String(open));});
+document.getElementById('copyBtn').addEventListener('click',async()=>{const value=CONFIG.numeroBizum;const toast=document.getElementById('toast');try{await navigator.clipboard.writeText(value);toast.textContent='Número copiado.';}catch{toast.textContent='No se pudo copiar automáticamente. Mantén pulsado el número para copiarlo.';}});
+</script>
+</body></html>
