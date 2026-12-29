@@ -52,7 +52,7 @@ function App() {
       <main id="inicio">
         <section className="hero shell">
           <div className="hero-copy">
-            <p className="eyebrow">Proyecto cumpleaños · 2026</p>
+            <p className="eyebrow">Cumpleaños · 9 de enero de 2027</p>
             <h1>
               Este año,
               <br />
@@ -66,6 +66,7 @@ function App() {
             <div className="tags" aria-label="Detalles de la bicicleta">
               <span>3T Ultra² Italia</span>
               <span>Talla XS</span>
+              <span>9 enero 2027</span>
               <span>Desde 1 €</span>
             </div>
             <a className="button button-primary" href="#aportar">
