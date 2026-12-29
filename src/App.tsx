@@ -141,13 +141,13 @@ function App() {
               <span className="card-number">02</span>
               <div>
                 <p className="eyebrow">Concepto recomendado</p>
-                <h3>“Mi nueva bici”</h3>
+                <h3>“Cumple Bici + tu nombre”</h3>
                 <p>
-                  Así podré identificar fácilmente la aportación y añadirla al progreso
-                  una vez verificada.
+                  Escribe “Cumple Bici” seguido de tu nombre. Así podré identificar
+                  fácilmente la aportación y añadirla al progreso una vez verificada.
                 </p>
               </div>
-              <span className="concept">Mi nueva bici</span>
+              <span className="concept">Cumple Bici · Tu nombre</span>
             </article>
           </div>
         </section>
