@@ -43,9 +43,9 @@ h1 em { color: var(--lime); font-style: normal; }
 .button:hover { transform: translateY(-2px); filter: brightness(1.05); }
 .button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 .button-primary { background: var(--lime); color: var(--ink); min-width: 205px; }
-.bike-frame { position: relative; min-height: 620px; overflow: hidden; border-radius: 4px; background: #292e28; }
-.bike-frame img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
-.bike-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 62%, rgba(7,12,9,.85)); }
+.bike-frame { position: relative; min-height: 620px; overflow: hidden; border-radius: 4px; background: #f7f7f5; }
+.bike-frame img { position: absolute; width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 28px; }
+.bike-frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 70%, rgba(7,12,9,.78)); }
 .bike-caption { position: absolute; z-index: 1; bottom: 26px; left: 28px; display: grid; gap: 4px; }
 .bike-caption span { color: var(--lime); font-size: .7rem; text-transform: uppercase; letter-spacing: .15em; }
 .bike-caption strong { font-family: Manrope, sans-serif; }

@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import bikeImage from '../operacion_bici/bicicleta.webp';
 
 const campaign = {
   raised: 1350,
@@ -66,11 +65,11 @@ function App() {
 
           <div className="bike-frame">
             <img
-              src={bikeImage}
-              alt="Bicicleta 3T Ultra² Italia elegida para el regalo"
+              src="/bicicleta-3t-avorio.jpg"
+              alt="Bicicleta blanca 3T Ultra² Italia Avorio elegida para el regalo"
             />
             <div className="bike-caption">
-              <span>El objetivo</span>
+              <span>3T Ultra² Italia · Avorio White</span>
               <strong>Más aventura. Menos excusas.</strong>
             </div>
           </div>
