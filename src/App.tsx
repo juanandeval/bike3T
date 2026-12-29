@@ -75,7 +75,7 @@ function App() {
 
           <div className="bike-frame">
             <img
-              src="/bicicleta-3t-avorio.jpg"
+              src={`${import.meta.env.BASE_URL}bicicleta-3t-avorio.jpg`}
               alt="Bicicleta blanca 3T Ultra² Italia Avorio elegida para el regalo"
             />
             <div className="bike-caption">
