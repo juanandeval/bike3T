@@ -1,8 +1,8 @@
 import { useState } from 'react';
 
 const campaign = {
-  raised: 1350,
-  percentage: 38.6,
+  raised: 1360,
+  percentage: 38.9,
 };
 
 const milestones = [
@@ -12,6 +12,13 @@ const milestones = [
     amount: 1350,
     label: 'Inicio de la campaña',
     type: 'owner',
+  },
+  {
+    title: 'Martín y Luca',
+    description: '¡Gracias por sumar vuestro primer empujón a la bicicleta!',
+    amount: 10,
+    label: 'Aportación verificada',
+    type: 'friend',
   },
 ] as const;
 
