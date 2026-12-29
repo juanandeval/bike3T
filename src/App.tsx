@@ -5,14 +5,6 @@ const campaign = {
   percentage: 38.6,
 };
 
-const sponsors = [
-  {
-    alias: 'Primer patrocinador',
-    message: 'La primera aportación ya está rodando.',
-    date: 'Hoy',
-  },
-];
-
 const milestones = [
   {
     title: 'Aportación inicial',
@@ -162,29 +154,6 @@ function App() {
 
         <section className="wall">
           <div className="shell">
-            <div className="section-heading horizontal">
-              <div>
-                <p className="eyebrow">Muro de agradecimientos</p>
-                <h2>El equipo que<br />hace que ruede.</h2>
-              </div>
-              <p>
-                Aquí aparecerán únicamente las personas que quieran compartir su alias
-                o mensaje. Los importes individuales nunca se mostrarán por defecto.
-              </p>
-            </div>
-            <div className="sponsor-list">
-              {sponsors.map((sponsor) => (
-                <article key={sponsor.alias}>
-                  <span className="avatar" aria-hidden="true">PP</span>
-                  <div>
-                    <h3>{sponsor.alias}</h3>
-                    <p>{sponsor.message}</p>
-                  </div>
-                  <time>{sponsor.date}</time>
-                </article>
-              ))}
-            </div>
-
             <div className="timeline-heading">
               <p className="eyebrow">Cronología de la operación</p>
               <h3>Así empezó a rodar.</h3>
