@@ -13,6 +13,16 @@ const sponsors = [
   },
 ];
 
+const milestones = [
+  {
+    title: 'Aportación inicial',
+    description: 'Mi punto de partida para poner en marcha la operación.',
+    amount: 1350,
+    label: 'Inicio de la campaña',
+    type: 'owner',
+  },
+] as const;
+
 const euros = new Intl.NumberFormat('es-ES', {
   style: 'currency',
   currency: 'EUR',
@@ -173,6 +183,38 @@ function App() {
                 </article>
               ))}
             </div>
+
+            <div className="timeline-heading">
+              <p className="eyebrow">Cronología de la operación</p>
+              <h3>Así empezó a rodar.</h3>
+            </div>
+            <ol className="timeline" aria-label="Cronología de aportaciones verificadas">
+              {milestones.map((milestone, index) => (
+                <li key={`${milestone.type}-${index}`}>
+                  <span className="timeline-marker" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <div className="timeline-content">
+                    <div>
+                      <span className="timeline-label">{milestone.label}</span>
+                      <h4>{milestone.title}</h4>
+                      <p>{milestone.description}</p>
+                    </div>
+                    <strong>{euros.format(milestone.amount)}</strong>
+                  </div>
+                </li>
+              ))}
+              <li className="timeline-next">
+                <span className="timeline-marker" aria-hidden="true">+</span>
+                <div className="timeline-content">
+                  <div>
+                    <span className="timeline-label">Siguiente hito</span>
+                    <h4>La próxima aportación verificada</h4>
+                    <p>Aparecerá aquí automáticamente cuando conectemos el backend.</p>
+                  </div>
+                </div>
+              </li>
+            </ol>
           </div>
         </section>
 
